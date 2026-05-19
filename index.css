@@ -130,7 +130,6 @@ section > * {
     color: inherit;        /* prevents blue/purple link color */
     cursor: pointer;
 
-    border: 2px solid black;
 }
 
 .project-card img {
