@@ -124,12 +124,20 @@ section > * {
     overflow: hidden;
     border: 1px solid #ddd;
     padding: 0.5rem;
+
+    display: block;
+    text-decoration: none; /* removes underline */
+    color: inherit;        /* prevents blue/purple link color */
+    cursor: pointer;
+
+    border: 2px solid black;
 }
 
 .project-card img {
     width: 100%;
     aspect-ratio: 16 / 10;
     object-fit: cover;
+    box-shadow: 0 0 2px black;
 }
 
 .project-info {
