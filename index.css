@@ -129,7 +129,6 @@ section > * {
     text-decoration: none; /* removes underline */
     color: inherit;        /* prevents blue/purple link color */
     cursor: pointer;
-
 }
 
 .project-card img {
