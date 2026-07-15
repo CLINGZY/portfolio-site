@@ -1,140 +1,197 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="author" content="clinton">
-  <meta name="description" content="portfolio">
-  <link rel="stylesheet" href="index.css">
-  <title>Clinton | Portfolio</title>  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium business websites designed and built by Clinton.">
+    <meta name="author" content="Clinton">
+
+    <link rel="stylesheet" href="index.css">
+
+    <title>Clinton | Business Website Developer</title>
 </head>
 
-<body>  
-<!-- NAV -->  
-    <nav class="nav">
-        <h2>Clinton</h2>
-
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>  
-    
-    
-
-    
-<!-- HERO -->  
-    <section id="home" class="hero">
-        <h1>I build fast, responsive websites for businesses.</h1>
-
-        <p>Clean, functional websites that help you get customers.</p>
-
-        <a href="#projects" class="btn primary">View My Work</a>
-        <a href="#contact" class="btn secondary">Contact Me</a>
-    </section>  
-
-
-
-
-
-
-<!-- PROJECTS -->  
-    <section id="projects" class="projects">
-        <h2 class="projects-heading">My Projects</h2>
-
-        <div class="project-grid">
-            <a class="project-card" href="https://clingzy.github.io/Business-Landing-Page/" target="_blank">
-                <img loading="lazy" src="./images/landing-page.png" alt="Project">
-
-                <div class="project-info">
-                    <h3>Business Landing Page</h3>
-
-                    <p>Business landing page design</p>
-                    <span class="tech">HTML • CSS</span>   
-                </div>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="#home" class="logo">
+                Clinton<span>.</span>
             </a>
 
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#why-me">Why Me</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-            <a class="project-card" href="https://clingzy.github.io/Ecommerce-Demo/"  target="_blank">
-                <img loading="lazy" src="./images/ecommerce-demo.png" alt="Project">
-                <div class="project-info">
-                    <h3>E-commerce Demo</h3>
+            <div class="nav-right">
+                <a href="https://wa.me/2349070081056" target="_blank" class="nav-cta">
+                    Let's Talk
+                </a>
 
-                    <p>E-commerce frontend concept</p>
-                    <span class="tech">HTML • CSS • JS</span>
+                <button id="menuToggle" class="menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <p class="eyebrow">FRONTEND DEVELOPER • BUSINESS WEBSITES</p>
+                    <h1>Helping businesses look as professional online as they are in real life</h1>
+                    <p class="hero-description">I'm Clinton, a frontend developer specializing in premium business websites. Every website I build is designed to help businesses make a stronger first impression and encourage more enquiries</p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="https://wa.me/2349070081056" target="_blank" class="btn btn-secondary">Contact Me</a>
+                    </div>
+
+                    <div class="hero-points">
+                        <span>Responsive</span>
+                        <span>Fast Loading</span>
+                        <span>Mobile First</span>
+                        <span>Built For Business</span>
+                    </div>
                 </div>
-            </a>
 
-
-            <a class="project-card" href="https://clingzy.github.io/Crypto-Dashboard-Demo/" target="_blank">
-                <img loading="lazy" src="./images/crypto-dashboard.png" alt="Project">
-
-                <div class="project-info">
-                    <h3>Crypto Dashboard</h3>
-
-                    <p>Crypto dashboard UI demo</p>
-                    <span class="tech">HTML • CSS • JS</span>
+                <div class="hero-preview">
+                    <img src="./images/hero-preview.webp" alt="Preview of a premium business website built by Clinton">
                 </div>
-            </a>
+            </div>
+        </section>
 
+        <!-- PROJECTS -->
 
-            <a class="project-card" href="https://clingzy.github.io/Features-Manager/" target="_blank">
-                <img loading="lazy" src="./images/features-manager.png" alt="Project">
+        <section id="projects" class="projects">
 
-                <div class="project-info">
-                    <h3>Features Manager</h3>
+            <div class="section-header">
+                <p class="eyebrow">
+                    SELECTED WORK
+                </p>
 
-                    <p>Features manager interface demo</p>
-                    <span class="tech">HTML • CSS • JS</span>
+                <h2>
+                    Websites I've built.
+                </h2>
+
+                <p>
+                    A collection of business websites designed to build trust and convert visitors into enquiries.
+                </p>
+            </div>
+
+            <div id="projectGrid" class="project-grid"></div>
+
+        </section>
+
+        <!-- WHY ME -->
+
+        <section id="why-me" class="why-me">
+
+            <div class="section-header">
+                <p class="eyebrow">
+                    WHY WORK WITH ME
+                </p>
+
+                <h2>
+                    A website should do more than look nice.
+                </h2>
+            </div>
+
+            <div class="why-grid">
+
+                <article class="why-card">
+                    <h3>Premium Design</h3>
+                    <p>Your business should look trustworthy before people even contact you.</p>
+                </article>
+
+                <article class="why-card">
+                    <h3>Built For Every Device</h3>
+                    <p>Your customers use phones first. Your website should feel made for them.</p>
+                </article>
+
+                <article class="why-card">
+                    <h3>Focused On Results</h3>
+                    <p>Every section exists to answer questions, build confidence and encourage enquiries.</p>
+                </article>
+
+            </div>
+
+            <div class="about-me">
+                <h3>Hi, I'm Clinton.</h3>
+
+                <p>
+                    I'm Clinton, a frontend developer who builds premium websites for businesses. My focus is creating websites that build trust, communicate professionalism and make it easier for potential customers to reach out
+                </p>
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+
+        <section id="contact" class="contact">
+
+            <div class="contact-box">
+
+                <p class="eyebrow">
+                    LET'S WORK TOGETHER
+                </p>
+
+                <h2>
+                    Ready to give your business a premium online presence?
+                </h2>
+
+                <p>
+                    Whether you already know what you need or just have a few questions, feel free to reach out.
+                </p>
+
+                <div class="contact-buttons">
+                    <a href="https://wa.me/2349070081056" target="_blank" class="btn btn-primary">
+                        WhatsApp
+                    </a>
+
+                    <a href="tel:+2349070081056" class="btn btn-secondary">
+                        Call Me
+                    </a>
                 </div>
-            </a>
 
+                <div class="social-links">
+                    <a href="https://www.instagram.com/clinton_web_dev?igsh=cWdmdWFpbGF5b2F6" target="_blank">Instagram</a>
 
-            <a class="project-card" href="https://lux-hair-delta.vercel.app/" target="_blank">
-                <img loading="lazy" src="./images/luxe-hair-site-photo.png" alt="Project">
+                    <a href="https://www.facebook.com/clinton.uduophori" target="_blank">Facebook</a>
 
-                <div class="project-info">
-                    <h3>Complete Hair Salon Website</h3>
-
-                    <p>Complete hair salon website design and functionality</p>
-                    <span class="tech">HTML • CSS • JS</span>
+                    <a href="https://www.tiktok.com/@clintonwebdev?_r=1&_t=ZS-983e8Cx4dl7" target="_blank">TikTok</a>
                 </div>
-            </a>
-        </div>
-    </section>  
 
+            </div>
 
+        </section>
 
+    </main>
 
-<!-- ABOUT -->  
-    <section id="about" class="about">
-        <h2>About Me</h2>
-        <p>I'm a frontend developer focused on building clean and functional websites.</p>
-        <p>I help businesses create simple, effective online presence.</p>
-    </section>  
-        
+    <a href="https://wa.me/2349070081056" target="_blank" class="floating-contact">
+        Let's Talk
+    </a>
 
-
-
-
-<!-- CONTACT -->  
-    <section id="contact" class="contact">
-        <h2>Contact Me</h2>
-        <p>Have a project in mind? Let's work.</p>
-        <div class="contact-links">
-            <a href="tel:+2349070081056">Call</a>
-            <a href="https://wa.me/2349070081056" target="_blank">WhatsApp</a>
-        </div>
-    </section>  
-
-
-
-
-  <!-- FOOTER -->  
     <footer class="footer">
-        <p>&copy; 2026 Clinton</p>
+        <h3>Clinton<span>.</span></h3>
+
+        <p>
+            Premium business websites by Clinton.
+        </p>
+
+        <p>
+            © 2026 Clinton
+        </p>
     </footer>
+
+    <script src="./data/projects.js"></script>
+    <script src="index.js"></script>
 </body>
 </html>
