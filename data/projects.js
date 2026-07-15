@@ -27,7 +27,7 @@ const projects=[
     },
     {
         title:"Interior Design Studio",
-        description:"A modern interior design website template that highlights beautiful spaces, thoughtful design and encourages potential clients to start their project.",
+        description:"A premium interior design website template carefully structured to build trust, showcase expertise and give potential clients the confidence to make contact.",
         image:"./images/interior-designer.png",
         preview:"https://interiordesigner-xi.vercel.app/",
         contact: whatsapp,
@@ -39,7 +39,7 @@ const projects=[
     },
     {
         title:"Luxe Hair",
-        description:"A modern beauty website template designed to showcase premium hair products, highlight services and make it easy for clients to enquire or place an order.",
+        description:"A modern beauty website template designed to showcase premium hair products, highlight services and make it easy for clients to enquire.",
         image:"./images/lux-hair.png",
         preview:"https://lux-hair-delta.vercel.app/",
         contact: whatsapp,
