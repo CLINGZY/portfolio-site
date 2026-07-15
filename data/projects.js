@@ -2,38 +2,38 @@ const whatsapp= "https://wa.me/2349070081056"
 
 const projects=[
     {
-        title:"Luxury Interior Designer",
-        description:"A premium website designed to help interior design businesses build trust and generate enquiries.",
-        image:"./images/interior-designer.webp",
-        preview:"https://example.com",
+        title:"Prestige Collective",
+        description:"A premium website template designed for businesses that want to showcase their work with elegance, strong visuals and a refined online presence.",
+        image:"./images/prestige-collective.png",
+        preview:"https://prestige-collective.vercel.app/",
         contact: whatsapp,
+        tags:[
+            "Luxury",
+            "Portfolio",
+            "Responsive"
+        ]
+    },
+    {
+        title:"Barber Shop Template",
+        description:"A clean, lightweight website template for barbers, salons and similar businesses looking to present their services professionally and make it easy for clients to get in touch.",
+        image:"./images/barber.png",
+        preview:"https://business-iota-roan.vercel.app/",
+        contact: whatsapp,
+        tags:[
+            "Barber",
+            "Salon",
+            "Responsive"
+        ]
+    },
+    {
+        title:"Interior Design Studio",
+        description:"A modern interior design website template that highlights beautiful spaces, thoughtful design and encourages potential clients to start their project.",
+        image:"./images/interior-designer.png",
+        preview:"https://interiordesigner-xi.vercel.app/",
+        contact:"https://wa.me/2349070081056",
         tags:[
             "Interior Design",
-            "Responsive",
-            "Business"
-        ]
-    },
-    {
-        title:"Spa & Beauty",
-        description:"A modern spa website focused on showcasing services, building credibility and encouraging bookings.",
-        image:"./images/spa-beauty.webp",
-        preview:"https://example.com",
-        contact: whatsapp,
-        tags:[
-            "Spa",
-            "Beauty",
-            "Business"
-        ]
-    },
-    {
-        title:"Law Firm",
-        description:"A clean professional website that helps legal practices establish authority and attract new clients.",
-        image:"./images/law-firm.webp",
-        preview:"https://example.com",
-        contact: whatsapp,
-        tags:[
-            "Law",
-            "Professional",
+            "Modern",
             "Responsive"
         ]
     },
@@ -48,29 +48,5 @@ const projects=[
             "Modern",
             "Mobile First"
         ]
-    },
-    {
-        title:"Restaurant",
-        description:"A stylish restaurant website that highlights menus, atmosphere and reservation details.",
-        image:"./images/restaurant.webp",
-        preview:"https://example.com",
-        contact: whatsapp,
-        tags:[
-            "Restaurant",
-            "Food",
-            "Responsive"
-        ]
-    },
-    {
-        title:"Construction Company",
-        description:"A business-focused website built to showcase projects, services and company credibility.",
-        image:"./images/construction.webp",
-        preview:"https://example.com",
-        contact: whatsapp,
-        tags:[
-            "Construction",
-            "Corporate",
-            "Business"
-        ]
     }
-];
+]
