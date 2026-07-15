@@ -30,7 +30,7 @@ const projects=[
         description:"A modern interior design website template that highlights beautiful spaces, thoughtful design and encourages potential clients to start their project.",
         image:"./images/interior-designer.png",
         preview:"https://interiordesigner-xi.vercel.app/",
-        contact:"https://wa.me/2349070081056",
+        contact: whatsapp,
         tags:[
             "Interior Design",
             "Modern",
@@ -38,15 +38,15 @@ const projects=[
         ]
     },
     {
-        title:"Real Estate",
-        description:"A premium property website built to showcase listings and generate qualified enquiries.",
-        image:"./images/real-estate.webp",
-        preview:"https://example.com",
+        title:"Luxe Hair",
+        description:"A modern beauty website template designed to showcase premium hair products, highlight services and make it easy for clients to enquire or place an order.",
+        image:"./images/lux-hair.png",
+        preview:"https://lux-hair-delta.vercel.app/",
         contact: whatsapp,
         tags:[
-            "Real Estate",
-            "Modern",
-            "Mobile First"
+            "Beauty",
+            "Hair",
+            "Responsive"
         ]
     }
 ]
